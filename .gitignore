@@ -1,23 +1,13 @@
-# Dataset files — do not commit
+# Data and large outputs are never committed (TUH and SEED licenses forbid redistribution)
+cache/
+runs/
+runs_v2/
 *.edf
-*.npy
 *.mat
-*.csv
-
-# Notebook checkpoints
-.ipynb_checkpoints/
-**/.ipynb_checkpoints/
-
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Model weights
-*.pth
+*.npy
+*.npz
 *.pt
-*.ckpt
+*.pth
+*.csv.gz
+__pycache__/
+.ipynb_checkpoints/
